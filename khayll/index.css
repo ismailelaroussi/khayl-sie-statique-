@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+body{
+    background-image: linear-gradient(to right ,rgb(213, 204, 191),rgba(130, 109, 90, 0.605) );
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    color: rgba(0, 0, 0, 0.756);
+    text-decoration: none;
+}
+.container{
+   width: 97%;
+   height: 580px;
+   background-image:linear-gradient(to right,rgb(213, 204, 191),rgba(130, 109, 90, 0.473)) ,url(fars.png) ;
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+header {
+    display: flex;
+   
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(
+        to right,
+        rgb(213, 204, 191),
+        rgba(130, 109, 90, 0.144)
+    );
+    padding: 15px 40px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* ================= LOGO ================= */
+.logo {
+    font-size: 28px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color:#333 ;
+}
+.logo a{
+    text-decoration: none;
+    color: #333;
+}
+/* ================= NAVIGATION ================= */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Hover uniquement sur les liens NON actifs */
+nav a:not(.active):hover {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+/* Lien actif */
+nav a.active {
+    background-color: #333;
+    color:rgb(213, 204, 191) ;
+    font-weight: bold;
+}
+.btn a{
+    text-decoration: none;
+    color:rgb(213, 204, 191) ;
+}
+
+.btn {
+    background-color:#333;
+    color:rgb(213, 204, 191) ;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+    
+}
+
+.btn:hover {
+    background-color: #333333a0;
+}
+
+h2{
+    font-size: 100px;
+}
+.article{
+    width:40% ;
+    margin-top: 50px;
+    padding: 30px;
+    font-size: 20px;
+    color:rgba(0, 0, 0, 0.756) ;
+}

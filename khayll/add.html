@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajouter mon article</title>
+    <link rel="stylesheet" href="add.css">
+</head>
+<body>
+    <div class="container">
+        <div class="container">
+    <header>
+    <div class="logo"><a href="index.html">KHAYL</a></div>
+    <nav>
+        <ul>
+            <li><a href="a_propos.html">À propos</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            
+        </ul>
+    </nav>
+    <button class="btn">+ Ajouter mon article</button>
+</header><br><br><br>
+        <h2>Ajouter mon article</h2>
+        <form action="" class="contact-form">
+            <label for="name">Nom complet</label>
+            <input type="text" name="name" placeholder="Nom complet"><br><br>
+            <label for="email">Email</label> 
+            <input type="email" name="email" placeholder="Saisir votre email"><br><br>
+            <label for="tel">Numero de telephone</label>
+            <input type="tel" pattern="\+212{9}[0-9]" placeholder="+212 XXXXXXXXX"><br><br>
+            <label for="article">Choisir votre article</label>
+            <select name="lg" id="langage">
+              <option value="">--Choisir -</option>
+              <option value="Cheval">Cheval</option>
+              <option value="Selle">Selle</option>
+              <option value="Tenue">Tenue</option>
+              <option value="Bride">Bride</option>
+            </select><br><br>
+            <label for="imj">Imaje d'article</label>
+            <input type="file"  name="Imaje" multiple><br><br>
+            <textarea name="description"  placeholder="Donnez les informations et decrivez l'article ajouter d'une maniere coherrente ">
+               
+            </textarea>
+            <input type="submit" class="submit" value="Ajouter">
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,149 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", serif;
+}
+
+/* ================= BODY ================= */
+body {
+    padding: 20px;
+    background-image: linear-gradient(
+        to right,
+        rgb(213, 204, 191),
+        rgba(130, 109, 90, 0.605)
+    );
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    width: 97%;
+    min-height: 580px;
+    background-image:
+        linear-gradient(
+            to right,
+            rgb(213, 204, 191),
+            rgba(130, 109, 90, 0.473)
+        ),
+        url(fars.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+/* ================= HEADER ================= */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(
+        to right,
+        rgb(213, 204, 191),
+        rgba(130, 109, 90, 0.144)
+    );
+    padding: 15px 40px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* ================= LOGO ================= */
+.logo {
+    font-size: 28px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color:#333 ;
+}
+.logo a{
+    text-decoration: none;
+    color: #333;
+}
+/* ================= NAVIGATION ================= */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Hover uniquement sur les liens NON actifs */
+nav a:not(.active):hover {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+/* Lien actif */
+nav a.active {
+    background-color: #333;
+    color:rgb(213, 204, 191) ;
+    font-weight: bold;
+}
+
+
+.btn {
+    background-color:transparent ;
+    color:transparent;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color:  #333;
+}
+.contact-form {
+    width: 400px;
+    margin: auto;
+    background-color:transparent;
+    padding: 25px;
+    border: 3px #333 solid;
+    border-radius: 8px;
+    color:#333 ;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    border: none;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.contact-form textarea {
+    height: 100px;
+}
+
+.submit {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.submit :hover {
+    background-color: #555;
+}
